@@ -8,13 +8,14 @@
 body { font-family: -apple-system, "Hiragino Sans", sans-serif; max-width: 720px; margin: 0 auto; padding: 24px; line-height: 1.8; color: #333; }
 h1 { font-size: 1.6em; border-bottom: 2px solid #87CEFA; padding-bottom: 8px; }
 h2 { font-size: 1.2em; margin-top: 2em; color: #2a6f97; }
+h3 { font-size: 1.05em; color: #2a6f97; }
 footer { margin-top: 3em; font-size: 0.85em; color: #888; }
 .important { background: #fff8e6; border-left: 4px solid #f0b429; padding: 12px 16px; }
 </style>
 </head>
 <body>
 <h1>momemo プライバシーポリシー</h1>
-<p>最終更新日: 2026年7月14日</p>
+<p>最終更新日: 2026年12月30日</p>
 
 <p>momemo（以下「本アプリ」）は、カップルがそれぞれの気持ちを共有し、AIによる関係改善アドバイスを受け取るための iOS アプリです。本ポリシーは、本アプリが取り扱う情報とその利用方法を説明します。</p>
 
@@ -30,19 +31,34 @@ footer { margin-top: 3em; font-size: 0.85em; color: #888; }
 <p>本アプリは音声データを収集・送信しません。録音と文字起こしは iOS の「ボイスメモ」機能によりお使いのデバイス上で行われ、本アプリが受け取るのは文字起こし後のテキストのみです。</p>
 
 <h2>3. AI処理と第三者への提供</h2>
+<p>文章の清書とアドバイスの作成に、Google の生成AI（Gemini API）を使用しています。アプリ内で送信に同意した後、次の内容を Google に送信します。</p>
+<ul>
+<li><strong>清書のため</strong>: 本アプリに共有した文字起こしの全文（同意した後は、共有した時点で、内容の確認や提出の前に送信します）</li>
+<li><strong>アドバイス作成のため</strong>: あなたとパートナーが提出したテキストと、それぞれの表示名・年齢・MBTI・ラブランゲージ（2人とも提出した時に送信します）</li>
+</ul>
+<p>同意は「設定」からいつでも取り消せます。ただし、取り消す前に提出したテキストは、パートナーが提出した時に送信されます。</p>
 <div class="important">
-<p>提出テキストの清書およびアドバイスの生成には Google の Gemini API を使用しています。本アプリが利用する API プランでは、<strong>送信されたテキストが Google によるサービス改善およびモデルの学習に利用される場合があります</strong>。機微な個人情報（実名、住所、金融情報など）はテキストに含めないことをおすすめします。</p>
+<p>本アプリが利用する API プランでは、<strong>送信した内容と AI の出力が、Google のサービス改善およびモデルの学習に利用される場合があり、Google の担当者が読むことがあります</strong>。実名、住所、金融情報などはテキストに含めないでください。表示名にも実名を使わないことをおすすめします。</p>
 </div>
+<p>詳しくは <a href="https://ai.google.dev/gemini-api/terms">Gemini API の利用規約</a>をご覧ください。</p>
 <p>上記のほか、法令に基づく場合を除き、収集した情報を第三者に提供することはありません。広告目的でのデータ利用・提供は行いません。</p>
 
 <h2>4. データの保存</h2>
-<p>データは Cloudflare のインフラストラクチャ上に保存されます。通信はすべて TLS により暗号化されます。</p>
+<p>データは Cloudflare のインフラストラクチャ上（アジア太平洋地域のデータベース）に保存されます。通信はすべて TLS により暗号化されます。</p>
+
+<h3>外国での取り扱いについて</h3>
+<p>Google と Cloudflare は米国に本社を置く事業者で、データは日本の外で処理・保存されることがあります。</p>
+<ul>
+<li><strong>国名</strong>: 処理・保存される国は特定できません。Google の上記の規約には、本アプリが利用するプランでの処理国の記載がなく、Cloudflare のデータベースは地域（アジア太平洋）までしか分からないためです。</li>
+<li><strong>米国の制度</strong>: 民間部門を包括する連邦の個人情報保護法はなく、分野ごとの法律があります。米国は APEC の CBPR システムに参加しています。詳しくは<a href="https://www.ppc.go.jp/enforcement/infoprovision/laws/offshore_report_america/">個人情報保護委員会の調査</a>をご覧ください。</li>
+<li><strong>事業者の保護措置</strong>: Cloudflare はグローバル CBPR の認証を受けていると<a href="https://www.cloudflare.com/cloudflare-customer-dpa/">公表</a>しています。Google の取り組みは <a href="https://policies.google.com/privacy/frameworks?hl=ja">Google の説明ページ</a>をご覧ください。</li>
+</ul>
 
 <h2>5. データの共有範囲</h2>
 <p>提出テキストとアドバイスは、ペアリングしたパートナーとの間でのみ共有されます。提出前のテキストがパートナーに表示されることはありません。</p>
 
 <h2>6. データの削除</h2>
-<p>アプリ内の「設定」→「アカウントを削除」から、いつでもアカウントを削除できます。削除は即時に行われ、あなたのプロフィールおよびパートナーと共有していた提出テキスト・アドバイスがすべて削除されます。</p>
+<p>アプリ内の「設定」→「アカウントを削除」から、いつでもアカウントを削除できます。削除は即時に行われ、あなたのプロフィールおよびパートナーと共有していた提出テキスト・アドバイスがすべて削除されます。ただし、すでに Google に送信した内容は、本アプリから削除することはできません。</p>
 
 <h2>7. サブスクリプション</h2>
 <p>課金は Apple の App Store を通じて処理されます。本アプリがクレジットカード情報等を取得することはありません。</p>
